@@ -21,8 +21,11 @@ Restoration crews lose hours every week rewriting the same information: first-ca
 | [`loss-intake-summarizer`](skills/loss-intake-summarizer) | Turns first-call notes, texts, or voicemail transcripts into a structured loss summary | Raw notes | Loss summary + missing-info list |
 | [`drying-report`](skills/drying-report) | Turns daily moisture and atmospheric readings into a drying narrative with goals met / not met | Moisture log | Drying report + GPP calculations |
 | [`scope-narrative`](skills/scope-narrative) | Turns a room-by-room walkthrough into an adjuster-friendly scope of work | Walkthrough notes | Scope narrative by room |
+| [`supplement-request`](skills/supplement-request) | Drafts a supplement for work found after the estimate was approved, with the reason and evidence for each item | Approved scope + new findings | Supplement request |
+| [`photo-captions`](skills/photo-captions) | Captions job photos consistently and lists the shots a reviewer will ask for | Photo list + tech notes, or photos | Photo log + missing-shot list |
+| [`temp-power-load`](skills/temp-power-load) | Plans drying equipment across the building's circuits so nothing trips | Equipment amps + breaker list | Circuit plan + calculations |
 
-More coming: supplement request drafter, photo report captioner, temporary power load estimator, customer update writer, job closeout pack.
+More coming: customer update writer, job closeout pack.
 
 ## Quick start
 
@@ -42,7 +45,7 @@ Point the Skills API at any folder under `skills/`. Each folder is a self-contai
 
 ## Try it with the examples
 
-Every skill ships with an `examples/` folder containing a realistic input and the output it should produce. Paste the input into Claude with the skill enabled and compare.
+Every skill ships with an `examples/` folder containing a realistic input and the output it should produce. All the examples follow one fictional job, a dishwasher leak at 88 Birch Ln, from the first call through drying, scope, photos, power, and supplement. Paste an input into Claude with the skill enabled and compare.
 
 ## Ground rules these skills follow
 
